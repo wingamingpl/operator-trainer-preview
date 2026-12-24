@@ -1,5 +1,6 @@
-2.0.5 Preview 4
-- New in this preview: ESP markers and lines should cost less FPS.
+2.0.5 Preview 5
+- New in this preview: spawning bots and reinforcements should also work while you're dead or in the free camera.
+- From Preview 4: ESP markers and lines should cost less FPS.
 - From Preview 3: fixes for Auto-Sprint, Slide, Third Person and the settings file error in MelonLoader, plus a Credits tab.
 - From Preview 2: fixes for No Weapon Sway, No Spread, Cancel Reload and Free Camera Speed.
 - Fixed: Infinite Ammo, Refill All Pouches, Instant Medical Items, Unlock All and No Pain Screen Effect.
