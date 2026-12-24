@@ -1,9 +1,10 @@
-1.2.5 Preview 1
-- Better FPS with ESP, the compass and AI options on.
-- Teleport to Objective and a Teleport List.
-- Spawner: spawn bots frozen, passive or blind, or right in front of you.
-- Auto Reload, Infinite Magazines, No Flashbang Effect.
-- Hit marker, damage numbers, tracers, kill feed, radar.
-- Slow-Motion AI, Freeze All Except Target, ESP doors.
-- Save the time and weather per map, two new night presets.
-- Undo Last Change, Turn Everything Off, better search.
+2.0.5 Preview 1
+- Fixed: Infinite Ammo, Refill All Pouches, Instant Medical Items, Unlock All and No Pain Screen Effect.
+- Player: ghost mode, dash, wall climbing, loadout slots and injuries.
+- Guns: burst size, ammo types, shot trails, killer cam and cluster grenades.
+- Bots: squads, morale, reinforcements, spawn zones and skill per type.
+- Training: 6 aim and skill drills, a warm-up and your own range.
+- 7 new game modes, Campaign Run and Contracts.
+- Autopilot, strike plans, map tools, camera extras and your own music.
+- Lobby: pings, drawing, roles, votes and host rules.
+- Menu: beginner menu, typo search, full backup and controller buttons.
