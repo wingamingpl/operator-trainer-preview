@@ -1,7 +1,9 @@
-2.0.5 Preview 6
-- This is planned as the last preview before the 2.0.5 release.
-- New in this preview: safe start. If the game doesn't start properly twice in a row, every option is turned off and your old options are kept as a backup. Holding Shift while the game starts also turns every option off.
-- Fixes to check: Unlock All while the clothing bench is open, and Bot Morale.
+2.0.5 Preview 7
+- Fixes to check: bots you spawn and reinforcements deal damage, See IR Lasers, Explosive Bullets, Cluster Grenades, Bot Weapon and Bots Notice Your Laser.
+- Fixed: the free camera turns off when you die.
+- New: a poll window can open on a map, where you can vote or dismiss it.
+- From Preview 6: safe start. If the game doesn't start properly twice in a row, every option is turned off and your old options are kept as a backup. Holding Shift while the game starts also turns every option off.
+- Also from Preview 6, please check: Unlock All while the clothing bench is open, and Bot Morale.
 - From Preview 5: Clean Up Bodies & Weapons under Misc > Performance removes dead bots and dropped guns after 1 to 5 minutes. It's off until you turn it on.
 - Also from Preview 5, please check: Snap Lines, Skeleton and 3D Boxes, Fast Reload, Free Camera FOV and Reinforcements.
 - Changed: Slide slows down to a stop, and Third Person is closer and zooms in while you aim.
