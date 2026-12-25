@@ -1,6 +1,9 @@
-2.0.5 Preview 5
-- New in this preview: Clean Up Bodies & Weapons under Misc > Performance removes dead bots and dropped guns after 1 to 5 minutes. It's off until you turn it on.
-- Fixes to check: Snap Lines, Skeleton and 3D Boxes, Fast Reload, Free Camera FOV and Reinforcements.
+2.0.5 Preview 6
+- This is planned as the last preview before the 2.0.5 release.
+- New in this preview: safe start. If the game doesn't start properly twice in a row, every option is turned off and your old options are kept as a backup. Holding Shift while the game starts also turns every option off.
+- Fixes to check: Unlock All while the clothing bench is open, and Bot Morale.
+- From Preview 5: Clean Up Bodies & Weapons under Misc > Performance removes dead bots and dropped guns after 1 to 5 minutes. It's off until you turn it on.
+- Also from Preview 5, please check: Snap Lines, Skeleton and 3D Boxes, Fast Reload, Free Camera FOV and Reinforcements.
 - Changed: Slide slows down to a stop, and Third Person is closer and zooms in while you aim.
 - Also new: spawning bots and reinforcements should also work while you're dead or in the free camera.
 - From Preview 4: ESP markers and lines should cost less FPS.
