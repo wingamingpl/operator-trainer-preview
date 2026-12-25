@@ -1,7 +1,8 @@
-2.0.5 Preview 7
-- Fixes to check: bots you spawn and reinforcements deal damage, See IR Lasers, Explosive Bullets, Cluster Grenades, Bot Weapon and Bots Notice Your Laser.
-- Fixed: the free camera turns off when you die.
-- New: a poll window can open on a map, where you can vote or dismiss it.
+2.0.5 Preview 8
+- Fix to check: AI Health Multiplier follows the slider, hurt bots slow down, and bots get normal health back when you turn it off.
+- From Preview 7, please check: bots you spawn and reinforcements deal damage, See IR Lasers, Explosive Bullets, Cluster Grenades, Bot Weapon and Bots Notice Your Laser.
+- From Preview 7: the free camera turns off when you die.
+- Also from Preview 7: a poll window can open on a map, where you can vote or dismiss it.
 - From Preview 6: safe start. If the game doesn't start properly twice in a row, every option is turned off and your old options are kept as a backup. Holding Shift while the game starts also turns every option off.
 - Also from Preview 6, please check: Unlock All while the clothing bench is open, and Bot Morale.
 - From Preview 5: Clean Up Bodies & Weapons under Misc > Performance removes dead bots and dropped guns after 1 to 5 minutes. It's off until you turn it on.
