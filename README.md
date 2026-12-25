@@ -1,6 +1,6 @@
-# Operator Trainer Testers
+# TAC-OS Preview
 
-This repository holds the online settings for the **tester builds** of **Operator Trainer**, an in-game mod menu for OPERATOR made by **WindowsExpert**.
+This repository holds the online settings for the **preview (tester) builds** of **TAC-OS** (called Operator Trainer before 2.0.0), an in-game mod menu for OPERATOR made by **WindowsExpert**.
 
 Tester builds let players try a new version before it's released. They can have bugs, and options can change or be removed before the release.
 
@@ -28,7 +28,14 @@ Tester builds read these small text files when the game starts and every few min
 
 ## Privacy
 
-The mod only **downloads** these files. It doesn't upload anything, and it doesn't send your Steam ID or any other personal data anywhere.
+The mod only **downloads** the files in this repository. Like every internet connection, this shows your IP address to GitHub.
+
+Tester builds send the same data as the normal version:
+
+- **Performance stats** are sent every 15 minutes while you play a map. They have your FPS, the map, the options that are on, your graphics card, processor, memory and screen size, and a random id. They are on by default. You can turn them off in **Settings > Help & Bugs > Send Performance Stats**.
+- **Bug reports, votes and ratings** are only sent when you press the button. A bug report has the last 60 lines of your mod loader's log, which can also hold lines from your other mods.
+
+The mod doesn't add your name, email, Steam name or Steam ID to these. The full [privacy policy](https://github.com/wingamingpl/operator-trainer/blob/main/PRIVACY.md) says where the data goes and how long it is kept.
 
 ## Reporting bugs
 
@@ -36,7 +43,7 @@ That's what tester builds are for. Please report bugs in the **Bugs** tab of the
 
 ## Terms of use
 
-Operator Trainer is made by WindowsExpert. All rights reserved.
+TAC-OS is made by WindowsExpert. All rights reserved.
 
 - Don't modify the mod, decompile it to change it, or remove or bypass its safety checks.
 - Don't re-upload or redistribute it, original or modified.
