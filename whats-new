@@ -1,5 +1,11 @@
-2.0.5 Preview 8
-- Fix to check: AI Health Multiplier follows the slider, hurt bots slow down, and bots get normal health back when you turn it off.
+2.0.5 Preview 9
+- Fixes to check: Infinite Grenades gives you a new grenade after each throw, and Sticky, Cluster and Impact Grenades work with flashbangs and 9-bangs.
+- Fixes to check: Top-Down View, Caster Mode, Orbit Camera, Bot Cam, Grenade Cam, Bullet Cam and camera spots.
+- Fixes to check: Hunt Me, Send Bots to Waypoint, Bot Memory, Bot Accuracy, Behaviour Preset and Bot Morale.
+- Fixes to check: Bullet Speed, No Bullet Drop, Ricochet Bullets, Shoot Through Walls, Change My Tracers and Explosive Bullets.
+- Fixes to check: Invisible to AI, AI Blind & Deaf, Silent Footsteps, Weapon Swap Speed, No Weapon Malfunctions and No Hit Shake.
+- Fixed: Laser Sight starts at the gun's barrel, and the arrow keys don't move the free camera while the menu is open.
+- From Preview 8, please check: AI Health Multiplier follows the slider, hurt bots slow down, and bots get normal health back when you turn it off.
 - From Preview 7, please check: bots you spawn and reinforcements deal damage, See IR Lasers, Explosive Bullets, Cluster Grenades, Bot Weapon and Bots Notice Your Laser.
 - From Preview 7: the free camera turns off when you die.
 - Also from Preview 7: a poll window can open on a map, where you can vote or dismiss it.
