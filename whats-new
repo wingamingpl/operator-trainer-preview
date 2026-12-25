@@ -1,5 +1,8 @@
 2.0.5 Preview 5
-- New in this preview: spawning bots and reinforcements should also work while you're dead or in the free camera.
+- New in this preview: Clean Up Bodies & Weapons under Misc > Performance removes dead bots and dropped guns after 1 to 5 minutes. It's off until you turn it on.
+- Fixes to check: Snap Lines, Skeleton and 3D Boxes, Fast Reload, Free Camera FOV and Reinforcements.
+- Changed: Slide slows down to a stop, and Third Person is closer and zooms in while you aim.
+- Also new: spawning bots and reinforcements should also work while you're dead or in the free camera.
 - From Preview 4: ESP markers and lines should cost less FPS.
 - From Preview 3: fixes for Auto-Sprint, Slide, Third Person and the settings file error in MelonLoader, plus a Credits tab.
 - From Preview 2: fixes for No Weapon Sway, No Spread, Cancel Reload and Free Camera Speed.
