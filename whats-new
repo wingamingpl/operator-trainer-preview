@@ -1,30 +1,10 @@
-2.0.5 Preview 9
-- Fixes to check: Infinite Grenades gives you a new grenade after each throw, and Sticky, Cluster and Impact Grenades work with flashbangs and 9-bangs.
-- Fixes to check: Top-Down View, Caster Mode, Orbit Camera, Bot Cam, Grenade Cam, Bullet Cam and camera spots.
-- Fixes to check: Hunt Me, Send Bots to Waypoint, Bot Memory, Bot Accuracy, Behaviour Preset and Bot Morale.
-- Fixes to check: Bullet Speed, No Bullet Drop, Ricochet Bullets, Shoot Through Walls, Change My Tracers and Explosive Bullets.
-- Fixes to check: Invisible to AI, AI Blind & Deaf, Silent Footsteps, Weapon Swap Speed, No Weapon Malfunctions and No Hit Shake.
-- Fixes to check: Bot Weapon gives any bot any gun when you play solo, and an open clothing or weapon bench updates when you turn on Unlock All.
-- Fixed: Laser Sight starts at the gun's barrel, and the arrow keys don't move the free camera while the menu is open.
-- From Preview 8, please check: AI Health Multiplier follows the slider, hurt bots slow down, and bots get normal health back when you turn it off.
-- From Preview 7, please check: bots you spawn and reinforcements deal damage, See IR Lasers, Explosive Bullets, Cluster Grenades, Bot Weapon and Bots Notice Your Laser.
-- From Preview 7: the free camera turns off when you die.
-- Also from Preview 7: a poll window can open on a map, where you can vote or dismiss it.
-- From Preview 6: safe start. If the game doesn't start properly twice in a row, every option is turned off and your old options are kept as a backup. Holding Shift while the game starts also turns every option off.
-- Also from Preview 6, please check: Unlock All while the clothing bench is open, and Bot Morale.
-- From Preview 5: Clean Up Bodies & Weapons under Misc > Performance removes dead bots and dropped guns after 1 to 5 minutes. It's off until you turn it on.
-- Also from Preview 5, please check: Snap Lines, Skeleton and 3D Boxes, Fast Reload, Free Camera FOV and Reinforcements.
-- Changed: Slide slows down to a stop, and Third Person is closer and zooms in while you aim.
-- Also new: spawning bots and reinforcements should also work while you're dead or in the free camera.
-- From Preview 4: ESP markers and lines should cost less FPS.
-- From Preview 3: fixes for Auto-Sprint, Slide, Third Person and the settings file error in MelonLoader, plus a Credits tab.
-- From Preview 2: fixes for No Weapon Sway, No Spread, Cancel Reload and Free Camera Speed.
-- Fixed: Infinite Ammo, Refill All Pouches, Instant Medical Items, Unlock All and No Pain Screen Effect.
-- Player: ghost mode, dash, wall climbing, loadout slots and injuries.
-- Guns: burst size, ammo types, shot trails, killer cam and cluster grenades.
-- Bots: squads, morale, reinforcements, spawn zones and skill per type.
-- Training: 6 aim and skill drills, a warm-up and your own range.
-- 7 new game modes, Campaign Run and Contracts.
-- Autopilot, strike plans, map tools, camera extras and your own music.
-- Lobby: pings, drawing, roles, votes and host rules.
-- Menu: beginner menu, typo search, full backup and controller buttons.
+2.1.0 Preview 1
+- This preview only works for people on the tester list. If you see "Testers only", send WindowsExpert your Steam profile link.
+- New: Settings > Checks & Repair. It checks your loader, files, start-up, settings and other mods, and helps to find the option behind a crash.
+- New: Settings > Security & Privacy. See if your copy is official, choose what the mod may send, read a bug report before you send it, and test the public lobby lock.
+- New: Trusted Friends and Host Log in the Lobby category.
+- New: Misc > FPS & Performance shows how many FPS each option takes.
+- New: FPS limits for battery, background and main menu, lighter graphics, FPS options per map, and an upscaler switch.
+- New: stutter log, benchmark and weekly FPS.
+- Experimental, please check: Overlay Refresh Rate, Smoke Detail, Grass Distance and Loading Boost.
+- The full test list is in Debug > Test Checklist and in the zip.
