@@ -1,10 +1,11 @@
-2.1.0 Preview 1
+2.1.0 Preview 2
 - This preview only works for people on the tester list. If you see "Testers only", send WindowsExpert your Steam profile link.
-- New: Settings > Checks & Repair. It checks your loader, files, start-up, settings and other mods, and helps to find the option behind a crash.
-- New: Settings > Security & Privacy. See if your copy is official, choose what the mod may send, read a bug report before you send it, and test the public lobby lock.
-- New: Trusted Friends and Host Log in the Lobby category.
-- New: Misc > FPS & Performance shows how many FPS each option takes.
-- New: FPS limits for battery, background and main menu, lighter graphics, FPS options per map, and an upscaler switch.
-- New: stutter log, benchmark and weekly FPS.
-- Experimental, please check: Overlay Refresh Rate, Smoke Detail, Grass Distance and Loading Boost.
+- New: Search has filters, goals, an options map and a list of options that clash. Type a letter on any page to filter it.
+- New: two favourite lists, folders for favourites, and Alt+Left / Alt+Right for the last pages.
+- New: Settings > Accessibility. Windows voice, large menu, one-hand keys, Calm Mode, marker shapes, a colour test and captions.
+- New: profiles with folders, icons, notes, a lock and the last 5 versions. You can copy one part of a profile or backup.
+- New: redo with Ctrl+Y, Demo Mode, portable settings, a QR code and undo for imports.
+- New: Hotkeys > More Hotkey Tools. Two-key combos, triple-tap, hold and scroll, groups, a clash check and a hotkey test.
+- New: controller favourite wheel, on-screen letters, rumble and button names.
+- Still to check from Preview 1: Checks & Repair, Security & Privacy and FPS & Performance.
 - The full test list is in Debug > Test Checklist and in the zip.
