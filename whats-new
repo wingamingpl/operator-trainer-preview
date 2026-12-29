@@ -1,11 +1,11 @@
-2.1.0 Preview 2
+2.1.0 Preview 3
 - This preview only works for people on the tester list. If you see "Testers only", send WindowsExpert your Steam profile link.
-- New: Search has filters, goals, an options map and a list of options that clash. Type a letter on any page to filter it.
-- New: two favourite lists, folders for favourites, and Alt+Left / Alt+Right for the last pages.
-- New: Settings > Accessibility. Windows voice, large menu, one-hand keys, Calm Mode, marker shapes, a colour test and captions.
-- New: profiles with folders, icons, notes, a lock and the last 5 versions. You can copy one part of a profile or backup.
-- New: redo with Ctrl+Y, Demo Mode, portable settings, a QR code and undo for imports.
-- New: Hotkeys > More Hotkey Tools. Two-key combos, triple-tap, hold and scroll, groups, a clash check and a hotkey test.
-- New: controller favourite wheel, on-screen letters, rumble and button names.
-- Still to check from Preview 1: Checks & Repair, Security & Privacy and FPS & Performance.
+- New: this preview tells WindowsExpert every 5 minutes that you are testing: your tester code, the map, your time, the options that are on and how many tests you ticked. You can turn it off in Settings > Security & Privacy > What the Mod Sends.
+- New: Settings > Messages. Choose which messages you see, move them, search the log, and turn on alerts for the mission, your gun and your health.
+- New: Misc > HUD & Screen. 12 new widgets, 5 saved layouts, layout codes, fading, and a crosshair for each kind of weapon.
+- New: Search > Help & Guides. Ask a question, short guides, a problem solver, example setups and a quiz.
+- New languages: German, French, Portuguese, Turkish, Japanese and Ukrainian. Also yards, pounds and Fahrenheit.
+- New: Community Presets in News, and a weekly challenge.
+- Changed after your reports: One-Hand Menu Keys, sticky keys, Press Instead of Hold, Calm Mode, Stable Horizon, Colour Test, Shadow Quality and Smoke Detail. Please try them again.
+- Changed: Clean Up Bodies & Weapons now also removes dropped meds, grenades and magazines.
 - The full test list is in Debug > Test Checklist and in the zip.
