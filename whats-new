@@ -1,11 +1,13 @@
-2.1.0 Preview 3
+2.1.0 Preview 4
 - This preview only works for people on the tester list. If you see "Testers only", send WindowsExpert your Steam profile link.
-- New: this preview tells WindowsExpert every 5 minutes that you are testing: your tester code, the map, your time, the options that are on and how many tests you ticked. You can turn it off in Settings > Security & Privacy > What the Mod Sends.
-- New: Settings > Messages. Choose which messages you see, move them, search the log, and turn on alerts for the mission, your gun and your health.
-- New: Misc > HUD & Screen. 12 new widgets, 5 saved layouts, layout codes, fading, and a crosshair for each kind of weapon.
-- New: Search > Help & Guides. Ask a question, short guides, a problem solver, example setups and a quiz.
-- New languages: German, French, Portuguese, Turkish, Japanese and Ukrainian. Also yards, pounds and Fahrenheit.
-- New: Community Presets in News, and a weekly challenge.
-- Changed after your reports: One-Hand Menu Keys, sticky keys, Press Instead of Hold, Calm Mode, Stable Horizon, Colour Test, Shadow Quality and Smoke Detail. Please try them again.
-- Changed: Clean Up Bodies & Weapons now also removes dropped meds, grenades and magazines.
+- This preview tells WindowsExpert every 5 minutes that you are testing: your tester code, the map, your time, the options that are on and how many tests you ticked. You can turn it off in Settings > Security & Privacy > What the Mod Sends.
+- Fixed: Grass Distance, Remove Grass and Remove Trees did nothing on many maps.
+- Fixed: Fewer Lights Far Away left the street lamps on.
+- Fixed: Overlay Refresh Rate at 30 flickered and looked pale.
+- Fixed: Test Name Remover said the IP address was still there. It was a false alarm.
+- Changed: after Menu Only Next Start the menu title says MENU ONLY, because options could still look switched on.
+- Changed: Crash Finder now explains that it switches the options by itself.
+- Please also try what changed in Preview 3: One-Hand Menu Keys, sticky keys, Press Instead of Hold, Calm Mode, Stable Horizon, Colour Test, Shadow Quality, Smoke Detail, and Clean Up Bodies & Weapons.
+- New since Preview 2: Settings > Messages, Misc > HUD & Screen, Search > Help & Guides, Community Presets, a weekly challenge, and German, French, Portuguese, Turkish, Japanese and Ukrainian.
+- If the game closes when you press Alt+Tab, please send the log of your mod loader and Player.log.
 - The full test list is in Debug > Test Checklist and in the zip.
