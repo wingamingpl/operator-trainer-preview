@@ -1,6 +1,13 @@
 2.1.0 Preview 8
 - Fixed: long pages like Debug went off the bottom of the screen. The menu now stays on the screen, and tall pages scroll with the selected row or the mouse wheel.
 - Fixed: small flaws in the OLED theme, like gaps in the frame, grey edges on the white row and texts that did not line up.
+- Fixed: after a long page the menu stayed too high. It now goes back to where you left it. If yours is still too high, drag it back once.
+- New: FPS Budget (Performance) tells you when your options cost more FPS than you allow.
+- New: OLED Care (Settings > Menu & Home > Menu Look) moves the menu and the HUD a few pixels every 3 minutes, so they don't burn into an OLED screen.
+- New: Night Dim (Settings > Accessibility > Seeing & Hearing) makes the menu and the HUD darker between two hours you pick.
+- New: Menu Key Helper (Hotkeys > More Hotkey Tools > Menu & Controller Keys) shows your menu key if you haven't opened the menu after 3 minutes, and lets you pick another one. It's on by default.
+- New: Let Go on Alt+Tab (same page) lets go of hotkeys you hold when you switch to another window.
+- There are two builds of Preview 8. If you don't have these new options, ask WindowsExpert for the newest file.
 - Changed: the main menu no longer shows the Try Something New row. It only has categories and pages now.
 - On a page that scrolls, the mouse wheel no longer changes sliders.
 - New in Preview 7: the OLED theme is now black and white. Pick it in Settings > Theme. The selected row is white with dark text, and red is only for errors, warnings and big actions.
