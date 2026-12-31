@@ -1,6 +1,10 @@
-2.1.0 Preview 7
-- New: the OLED theme is now black and white. Pick it in Settings > Theme. The selected row is white with dark text, and red is only for errors, warnings and big actions.
-- New: in OLED, the main menu shows how many options are on in each category.
+2.1.0 Preview 8
+- Fixed: long pages like Debug went off the bottom of the screen. The menu now stays on the screen, and tall pages scroll with the selected row or the mouse wheel.
+- Fixed: small flaws in the OLED theme, like gaps in the frame, grey edges on the white row and texts that did not line up.
+- Changed: the main menu no longer shows the Try Something New row. It only has categories and pages now.
+- On a page that scrolls, the mouse wheel no longer changes sliders.
+- New in Preview 7: the OLED theme is now black and white. Pick it in Settings > Theme. The selected row is white with dark text, and red is only for errors, warnings and big actions.
+- New in Preview 7: in OLED, the main menu shows how many options are on in each category.
 - Everything else is the same as in Preview 6. If you already tested something there, you don't need to test it again.
 - Preview 5 no longer works. Please use this one.
 - Removed: Menu PIN, Guest Mode, locked categories, Session Timer, Hold Ctrl for Risky Options, Password Backup and signed codes. You no longer need to test them.
