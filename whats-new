@@ -1,9 +1,11 @@
-2.1.0 Preview 5
+2.1.0 Preview 6
+- Preview 5 no longer works. Please use this one.
+- Removed: Menu PIN, Guest Mode, locked categories, Session Timer, Hold Ctrl for Risky Options, Password Backup and signed codes. You no longer need to test them.
+- Repair Settings is now in Settings > Checks & Repair > Settings File.
 - This preview only works for people on the tester list. If you see "Testers only", send WindowsExpert your Steam profile link.
 - This preview tells WindowsExpert every 5 minutes that you are testing: your tester code, the map, your time, the options that are on and how many tests you ticked. You can turn it off in Settings > Security & Privacy > What the Mod Sends.
 - New: Settings > Security & Privacy has a Security Page, a Download Checker, warnings about changed loader files and new mods, and a list of your last starts.
-- New: Menu PIN, Guest Mode, locked categories and a Session Timer.
-- New: backups with a password, signed codes, and a look into a code before you load it.
+- New: Look Into a Code shows what a settings code changes before you load it.
 - New: a list of every address the mod contacted, Offline Session, Ask Before Sending, Screenshot Privacy and Clean Logs.
 - New: Lobby > Play With TAC-OS Players has Lobby Safety, Friend Permissions, Kick History and What the Host Has On.
 - New: News > Community Board, with news, challenges and tips from WindowsExpert. It can still be empty.
