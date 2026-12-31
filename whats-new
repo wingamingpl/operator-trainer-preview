@@ -1,13 +1,13 @@
-2.1.0 Preview 4
+2.1.0 Preview 5
 - This preview only works for people on the tester list. If you see "Testers only", send WindowsExpert your Steam profile link.
 - This preview tells WindowsExpert every 5 minutes that you are testing: your tester code, the map, your time, the options that are on and how many tests you ticked. You can turn it off in Settings > Security & Privacy > What the Mod Sends.
-- Fixed: Grass Distance, Remove Grass and Remove Trees did nothing on many maps.
-- Fixed: Fewer Lights Far Away left the street lamps on.
-- Fixed: Overlay Refresh Rate at 30 flickered and looked pale.
-- Fixed: Test Name Remover said the IP address was still there. It was a false alarm.
-- Changed: after Menu Only Next Start the menu title says MENU ONLY, because options could still look switched on.
-- Changed: Crash Finder now explains that it switches the options by itself.
-- Please also try what changed in Preview 3: One-Hand Menu Keys, sticky keys, Press Instead of Hold, Calm Mode, Stable Horizon, Colour Test, Shadow Quality, Smoke Detail, and Clean Up Bodies & Weapons.
-- New since Preview 2: Settings > Messages, Misc > HUD & Screen, Search > Help & Guides, Community Presets, a weekly challenge, and German, French, Portuguese, Turkish, Japanese and Ukrainian.
+- New: Settings > Security & Privacy has a Security Page, a Download Checker, warnings about changed loader files and new mods, and a list of your last starts.
+- New: Menu PIN, Guest Mode, locked categories and a Session Timer.
+- New: backups with a password, signed codes, and a look into a code before you load it.
+- New: a list of every address the mod contacted, Offline Session, Ask Before Sending, Screenshot Privacy and Clean Logs.
+- New: Lobby > Play With TAC-OS Players has Lobby Safety, Friend Permissions, Kick History and What the Host Has On.
+- New: News > Community Board, with news, challenges and tips from WindowsExpert. It can still be empty.
+- New: Endless Waves for Hold the Building. It goes on until you die or leave the building, and saves your most waves.
+- Please also try the fixes from Preview 3 and 4 again if you haven't yet. They are in the test list.
 - If the game closes when you press Alt+Tab, please send the log of your mod loader and Player.log.
 - The full test list is in Debug > Test Checklist and in the zip.
