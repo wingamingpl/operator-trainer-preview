@@ -1,29 +1,18 @@
-2.1.0 Preview 8
-- Fixed: long pages like Debug went off the bottom of the screen. The menu now stays on the screen, and tall pages scroll with the selected row or the mouse wheel.
-- Fixed: small flaws in the OLED theme, like gaps in the frame, grey edges on the white row and texts that did not line up.
-- Fixed: after a long page the menu stayed too high. It now goes back to where you left it. If yours is still too high, drag it back once.
-- New: FPS Budget (Performance) tells you when your options cost more FPS than you allow.
-- New: OLED Care (Settings > Menu & Home > Menu Look) moves the menu and the HUD a few pixels every 3 minutes, so they don't burn into an OLED screen.
-- New: Night Dim (Settings > Accessibility > Seeing & Hearing) makes the menu and the HUD darker between two hours you pick.
-- New: Menu Key Helper (Hotkeys > More Hotkey Tools > Menu & Controller Keys) shows your menu key if you haven't opened the menu after 3 minutes, and lets you pick another one. It's on by default.
-- New: Let Go on Alt+Tab (same page) lets go of hotkeys you hold when you switch to another window.
-- There are two builds of Preview 8. If you don't have these new options, ask WindowsExpert for the newest file.
-- Changed: the main menu no longer shows the Try Something New row. It only has categories and pages now.
-- On a page that scrolls, the mouse wheel no longer changes sliders.
-- New in Preview 7: the OLED theme is now black and white. Pick it in Settings > Theme. The selected row is white with dark text, and red is only for errors, warnings and big actions.
-- New in Preview 7: in OLED, the main menu shows how many options are on in each category.
-- Everything else is the same as in Preview 6. If you already tested something there, you don't need to test it again.
-- Preview 5 no longer works. Please use this one.
-- Removed: Menu PIN, Guest Mode, locked categories, Session Timer, Hold Ctrl for Risky Options, Password Backup and signed codes. You no longer need to test them.
-- Repair Settings is now in Settings > Checks & Repair > Settings File.
+2.1.5 Preview 1
+The theme of 2.1.5 is your gun. Most of this has never been tried in the game yet.
+- New group: Player > Loadouts & Outfits. Loadout Slots moved there too.
+- New: Loadout by Mission Type, a saved loadout for night, long range or close quarters.
+- New: Random Loadout, with a rule for never two sniper rifles.
+- New: Loadout codes, to share your loadout with a friend.
+- New: ten saved outfits, and Outfit by Map.
+- New: Weight Planner, to see your weight and speed before you pick something.
+- New: Compare & Share Your Kit, your kit next to a saved one, and a picture of your kit for Discord.
+- New: Item Finder shows which part of your gear holds each item.
+- New: Merge Loose Rounds and Drop Empty Magazines (Player > Kit & Medical).
+- New: Fire Mode Memory and your own recoil for each gun (Combat > Fire Modes).
+- New page: Combat > Ammo, Shots & Bracing > Recoil, Sway & Realism. It has Realism Kit, Overheating, Heavy Triggers, Sway by Stamina, Steady Crouch, Recoil Direction, Smooth Full Auto, First Shot Accuracy and Auto-Rack.
+- New page: Gun Position & Gun Wheel (same group). Move the gun on your screen, and hold F7 to pick a saved gun.
+- New: Air Drag, Drop Table and Spotter Calls (Combat > Ammo, Shots & Bracing).
+- New options that change the game are off until you turn them on.
 - This preview only works for people on the tester list. If you see "Testers only", send WindowsExpert your Steam profile link.
 - This preview tells WindowsExpert every 5 minutes that you are testing: your tester code, the map, your time, the options that are on and how many tests you ticked. You can turn it off in Settings > Security & Privacy > What the Mod Sends.
-- New: Settings > Security & Privacy has a Security Page, a Download Checker, warnings about changed loader files and new mods, and a list of your last starts.
-- New: Look Into a Code shows what a settings code changes before you load it.
-- New: a list of every address the mod contacted, Offline Session, Ask Before Sending, Screenshot Privacy and Clean Logs.
-- New: Lobby > Play With TAC-OS Players has Lobby Safety, Friend Permissions, Kick History and What the Host Has On.
-- New: News > Community Board, with news, challenges and tips from WindowsExpert. It can still be empty.
-- New: Endless Waves for Hold the Building. It goes on until you die or leave the building, and saves your most waves.
-- Please also try the fixes from Preview 3 and 4 again if you haven't yet. They are in the test list.
-- If the game closes when you press Alt+Tab, please send the log of your mod loader and Player.log.
-- The full test list is in Debug > Test Checklist and in the zip.
